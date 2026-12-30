@@ -1,0 +1,12 @@
+body{margin:0;overflow:hidden;background:#10181a;color:#e8e4d4;font:14px system-ui,sans-serif;touch-action:none;user-select:none}
+#c{width:100vw;height:100dvh;display:block}
+#stats,#quest,#msg,#map,#pad,#btns,#panel{position:fixed}
+#stats{top:8px;left:8px;white-space:pre;text-shadow:0 1px 2px #000}
+#map{top:8px;right:8px;border:1px solid #c9b458}
+#quest{top:136px;right:8px;max-width:180px;text-align:right;color:#f0d96a;text-shadow:0 1px 2px #000}
+#msg{bottom:35%;width:100%;text-align:center;text-shadow:0 1px 3px #000}
+#panel{inset:0;background:#10181aee;overflow:auto;padding:20px;display:none}
+button{background:#263a3c;color:#e8e4d4;border:1px solid #c9b458;border-radius:4px;padding:10px;margin:3px;font:inherit}
+#pad{left:16px;bottom:16px;width:110px;height:110px;border:2px solid #fff6;border-radius:50%;display:grid;place-items:center}
+#btns{right:6px;bottom:10px;width:220px;text-align:right}
+@media(pointer:fine){#touch{display:none}}
